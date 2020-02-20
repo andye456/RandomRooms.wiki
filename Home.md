@@ -10,19 +10,31 @@ To reach the exit of the world, you will level up and be more powerful for furth
 ### Abilities
 Each character will have a set of predetermined abilities based on their race+class. This combined with their skill and weapon will determine whether or not you can defeat them in a fight. 
 ### Race
+
 Dwarf
+
 Elf
+
 Gnome
+
 Half-Elf
+
 Halfling
+
 Half-Orc
+
 Human
 ### Class
 Druid (cleric)
+
 Paladin (fighter)
+
 Ranger (fighter)
+
 Illusionist (magic user)
+
 Assassin (thief)
+
 Monk
 ### Character Generation
 Your character is generated when the game is started. You will always be Human, but can be any class.
