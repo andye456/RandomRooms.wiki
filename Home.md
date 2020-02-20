@@ -6,7 +6,14 @@ All characters and game-play is based on the Advanced Dungeons and Dragons Handb
 Random rooms is a D&D based game played in a procedurally generated maze of rooms
 
 ## Objective:
-To reach the exit of the world, you will level up and be more powerful for further adventures. If played as a multi player world, all players will be 'dumped' into the next world when one player exits. The player who 'exits' will gain more skill. All players will increase their skill by fighting. Ultimately it is of no advantage to exit the level as quickly as possible.
+To reach the exit of the world, you will level up and be more powerful for further adventures. 
+
+If played as a multi player world, all players will be 'dumped' into the next world when one player exits. 
+
+OR
+
+If one player exits a world a new world will be created if is doesn't exist, all other players will be left behind in the old world until they exit to the new world.
+
 ## Characters
 ### Abilities
 Each character will have a set of predetermined abilities based on their race+class. This combined with their skill and weapon will determine whether or not you can defeat them in a fight. 
