@@ -54,8 +54,8 @@ All fights are turn based against whoever you wish to fight - the fight may be i
 ## Weapons
 Each weapon causes a certain amount of damage and requires a certain skill level to use. Each weapon or ammunition item costs silver or gold. You can carry more than one weapon in your inventory, but you can only use one at a time. Swapping weapon mid fight will cost you a turn.
 ## Magic
-Magic spells can only be used by characters who are magicians - druids and illusionists, some of these spells can be more powerful than any conventional weapon. You can choose to play in a magic free world if you want!
-Magic isn't always the answer in a combat situation as the spell may take too long to enact, which leaves your opponent time to kill you with conventional weapons, which are always instant.
+Magic spells can only be used by characters who are magicians - druids and illusionists, some of these spells can be more powerful than any conventional weapon.
+Magic isn't always the answer in a combat situation as the spell may take too long to enact, which leaves your opponent time to kill you with conventional weapons, which are always instant. You will be told how many combat turns your spell will take to work then you can base your decision on whether to proceed or not  on the damage they can do in that number of turns.
 ## Items
 There are many items in the world, some are held in the shop, some on characters and some scattered around. Each item has a buy and sell price, you are unlikely to get more than you pay for anything unless another character offers you more because they need it.
 You can only carry so much which will be based on weight.
