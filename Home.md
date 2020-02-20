@@ -4,8 +4,9 @@ This will help you understand and play random rooms.
 All characters and game-play is based on the Advanced Dungeons and Dragons Handbook by Gary Gygax - TSR Games (1977). https://idiscepolidellamanticora.files.wordpress.com/2012/09/tsr2010-players-handbook.pdf. This book should be downloaded and digested. I have kept the characters etc. as close as possible to this original format, but have greatly simplified it in some respects.
 
 Random rooms is a D&D based game played in a procedurally generated maze of rooms
+
 ## Objective:
-To reach the exit of the world, you will level up and be more powerful for further adventures.
+To reach the exit of the world, you will level up and be more powerful for further adventures. If played as a multi player world, all players will be 'dumped' into the next world when one player exits. The player who 'exits' will gain more skill. All players will increase their skill by fighting. Ultimately it is of no advantage to exit the level as quickly as possible.
 ## Characters
 ### Abilities
 Each character will have a set of predetermined abilities based on their race+class. This combined with their skill and weapon will determine whether or not you can defeat them in a fight. 
