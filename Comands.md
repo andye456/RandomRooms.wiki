@@ -1,3 +1,6 @@
+All commands are single characters and are case-insensitive. The first letter in bold is the command to use.
+
+
 # Navigation
 **N,E,S,W** - to travel in that direction
 
