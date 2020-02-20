@@ -1,7 +1,7 @@
 # Navigation
 **N,E,S,W** - to travel in that direction
 
-**t**eleport <room-name> - teleport to the room with the given name
+**t**eleport _room-name_ - teleport to the room with the given name
 
 # Combat
 **F**ight - needs to be pressed for each turn of the fight.
@@ -13,12 +13,12 @@ Once a fight is won, the opponents items will appear on the floor.
 
 **s**cavenge all items
 
-**s**cavenge <item name>
+**s**cavenge _item name_
 
 You will automatically acquire silver and gold.
 
 # Using items/spells
-**U**se <item name> - uses they item for whatever the item is intended for.
+**U**se _item name_ - uses they item for whatever the item is intended for.
 
 If the item is a weapon and you are not currently wielding it you will.
 
@@ -30,6 +30,6 @@ Some items are consumable and some aren't.
 **I** shows your inventory and how much spare capacity you have.
 
 # Dropping/discarding items
-You can **d**rop <item name>
+You can **d**rop _item name_
 
 All commands are case-insensitive.
