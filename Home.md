@@ -37,8 +37,8 @@ Assassin (thief)
 
 Monk
 ### Character Generation
-Your character is generated when the game is started. You will always be Human, but can be any class.
-Other characters are created randomly as the rooms are generated. Each character will view you as one of; a friend, with suspicion or as an enemy.
+On first entering the world, your character is generated when the game is started. You will always be Human, but can be any class. Following games can be played with your saved character or you can create a new one. Other online human players can use their saved characters or create a new one. From a human player perspective you could be playing against many other human players or all AI players.
+All other characters are created randomly as the rooms are generated. Each character will view you as one of; a friend, with suspicion or as an enemy.
 #### Friend
 Friends can only be traded with - ask them what they are carrying and trade with them. If you attempt to fight then you will become a traitor and find you have no friends in the world. The ex-friends will turn back to friends as word gets out that you are killing your common enemies. This ca be played to your advantage as you gain skill.
 #### Suspicion
