@@ -11,6 +11,8 @@ All commands are single characters and are case-insensitive. The first letter in
 
 **R**etreat - retreat from the fight, your opponent will get one more turn
 
+s**U**rrender - concede the fight - you will lose all your items/money and some skill, but you won't die.
+
 # Picking up items
 Once a fight is won, the opponents items will appear on the floor.
 
