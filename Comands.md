@@ -7,7 +7,11 @@ All commands are single characters and are case-insensitive. The first letter in
 **t**eleport _room-name_ - teleport to the room with the given name
 
 # Combat
-**F**ight - needs to be pressed for each turn of the fight.
+**F** - Get information on the opponents characteristics, including their current hit-points
+
+**A**ttack - attack the opponent
+
+**P** - Get your characteristics including your current hit-points
 
 **R**etreat - retreat from the fight, your opponent will get one more turn
 
@@ -16,9 +20,9 @@ s**U**rrender - concede the fight - you will lose all your items/money and some 
 # Picking up items
 Once a fight is won, the opponents items will appear on the floor.
 
-**s**cavenge all items
+**C**ollect all items
 
-**s**cavenge _item name_
+**C**olect _item name_
 
 You will automatically acquire silver and gold.
 
